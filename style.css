@@ -1,0 +1,59 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  padding: 0 20px;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 50px;
+  background-color: brown;
+}
+
+.navbar-links {
+  display: flex;
+  flex: 1;
+  gap: 16px;
+  flex-direction: row;
+  justify-content: space-around;
+  list-style-type: none;
+}
+
+.navbar-link {
+  color: white;
+  text-decoration: none;
+}
+
+.navbar-btn {
+  flex-shrink: 0;
+}
+
+.navbar-logo {
+  width: 50px;
+  flex-shrink: 0;
+}
+
+.cards {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.card {
+  min-height: 400px;
+  flex: 1 1 300px;
+  max-width: 100%;
+  background-color: wheat;
+}
